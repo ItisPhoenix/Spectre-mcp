@@ -20,6 +20,7 @@
 [![Platform](https://img.shields.io/badge/Base-Kali%20Linux-blue?style=for-the-badge&logo=kalilinux)](https://www.kali.org/)
 [![MCP](https://img.shields.io/badge/MCP-Model%20Context%20Protocol-blue?style=for-the-badge)](https://modelcontextprotocol.io/)
 [![Python](https://img.shields.io/badge/Python-3.11+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
 [![Docker](https://img.shields.io/badge/Docker-Ready-2496ED?style=for-the-badge&logo=docker&logoColor=white)](#quick-start)
 
 </div>
@@ -431,6 +432,10 @@ This is a Docker daemon DNS issue, not a runtime issue. Configure DNS in your Do
 ## Disclaimer
 
 SPECTRE is intended for **authorised security research, penetration testing, and educational use only**. The author assumes no liability for misuse. You are solely responsible for ensuring you have written permission before testing any system.
+
+## License
+
+SPECTRE's own code is released under the [MIT License](LICENSE). The Kali Linux tools it runs inside the container keep their own licenses.
 
 ---
 
